@@ -1,9 +1,9 @@
 name: Generar viborita
 
 on:
-  workflow_dispatch:
   schedule:
     - cron: "0 5 * * *"
+  workflow_dispatch:
   push:
     branches: [main]
 
@@ -19,6 +19,12 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg?color_snake=#D95B96&color_dots=#270D20,#7B2857,#B04478,#F3ADC9,#FFF0F6
+
+      - name: Quitar la barra inferior
+        run: |
+          sudo chown -R "$USER" dist
+          sed -i -E 's/<rect class="u [^>]*>(<\/rect>)?//g' dist/snake.svg
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
