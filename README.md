@@ -20,13 +20,13 @@
 
 <p align="center"><img src="./separador.svg" width="100%" alt="" /></p>
 
-<p align="center"><img src="./titulo-perfil.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./titulo-perfil.svg" width="100%" alt="Perfil profesional" /></p>
 
-<p align="center"><img src="./perfil.svg" width="100%" alt="Perfil profesional" /></p>
+<p align="center"><img src="./perfil.svg" width="100%" alt="Desarrolladora backend Java y Spring Boot" /></p>
 
 <p align="center"><img src="./separador.svg" width="100%" alt="" /></p>
 
-<p align="center"><img src="./titulo-stack.svg" width="100%" alt="Tech stack" /></p>
+<p align="center"><img src="./titulo-stack.svg" width="100%" alt="Tecnologías" /></p>
 
 <p align="center"><a href="https://www.java.com" title="Java"><img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="Java" /></a> <a href="https://spring.io/" title="Spring"><img src="https://skillicons.dev/icons?i=spring" width="44" height="44" alt="Spring" /></a> <a href="https://nodejs.org" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" alt="Node.js" /></a> <a href="https://expressjs.com/" title="Express"><img src="https://skillicons.dev/icons?i=express" width="44" height="44" alt="Express" /></a> <a href="https://www.postgresql.org/" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres" width="44" height="44" alt="PostgreSQL" /></a> <a href="https://www.mysql.com/" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql" width="44" height="44" alt="MySQL" /></a> <a href="https://www.mongodb.com/" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb" width="44" height="44" alt="MongoDB" /></a> <a href="https://angular.dev/" title="Angular"><img src="https://skillicons.dev/icons?i=angular" width="44" height="44" alt="Angular" /></a> <a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React" /></a> <a href="https://developer.mozilla.org/es/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript" /></a> <a href="https://developer.mozilla.org/es/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML5" /></a> <a href="https://developer.mozilla.org/es/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css" width="44" height="44" alt="CSS3" /></a> <a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind" width="44" height="44" alt="Tailwind CSS" /></a> <a href="https://www.docker.com/" title="Docker"><img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker" /></a> <a href="https://www.jenkins.io/" title="Jenkins"><img src="https://skillicons.dev/icons?i=jenkins" width="44" height="44" alt="Jenkins" /></a> <a href="https://docs.github.com/actions" title="GitHub Actions"><img src="https://skillicons.dev/icons?i=githubactions" width="44" height="44" alt="GitHub Actions" /></a> <a href="https://maven.apache.org/" title="Maven"><img src="https://skillicons.dev/icons?i=maven" width="44" height="44" alt="Maven" /></a> <a href="https://www.postman.com/" title="Postman"><img src="https://skillicons.dev/icons?i=postman" width="44" height="44" alt="Postman" /></a> <a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" /></a> <a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub" /></a> <a href="https://about.gitlab.com/" title="GitLab"><img src="https://skillicons.dev/icons?i=gitlab" width="44" height="44" alt="GitLab" /></a> <a href="https://www.jetbrains.com/idea/" title="IntelliJ IDEA"><img src="https://skillicons.dev/icons?i=idea" width="44" height="44" alt="IntelliJ IDEA" /></a> <a href="https://code.visualstudio.com/" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="44" height="44" alt="VS Code" /></a></p>
 
@@ -34,32 +34,13 @@
 
 <p align="center"><img src="./separador.svg" width="100%" alt="" /></p>
 
-<p align="center"><img src="./titulo-competencias.svg" width="100%" alt="" /></p>
-
-<p align="center"><img src="./competencias.svg" width="100%" alt="Competencias técnicas" /></p>
-
-<p align="center"><img src="./titulo-experiencia.svg" width="100%" alt="" /></p>
-
-<p align="center"><img src="./experiencia.svg" width="100%" alt="Experiencia" /></p>
-
-<p align="center"><img src="./titulo-educacion.svg" width="100%" alt="" /></p>
-
-<p align="center"><img src="./educacion.svg" width="100%" alt="Educación" /></p>
-
-<p align="center"><img src="./separador.svg" width="100%" alt="" /></p>
-
-<p align="center"><img src="./titulo-contribuciones.svg" width="100%" alt="Mis contribuciones" /></p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AixaGonzales/AixaGonzales/output/snake.svg" width="100%" alt="Viborita recorriendo mis contribuciones" />
-</p>
-
 <p align="center"><img src="./titulo-proyectos.svg" width="100%" alt="Proyectos destacados" /></p>
 
 <p align="center">
   <a href="https://gitlab.com/aixa.gonzalesdelvalle.aburto"><img src="./edunova.svg" width="49%" alt="EduNova: microservicio de horarios" /></a>
   <a href="https://github.com/AixaGonzales?tab=repositories"><img src="./panaderia.svg" width="49%" alt="Panadería Jorgito: ventas e inventario" /></a>
 </p>
+
 <p align="center">
   <a href="https://github.com/vallegrande/AS241S6_08_ArteChain/tree/develop"><img src="./artechain.svg" width="49%" alt="ArteChain: marketplace de arte digital" /></a>
   <a href="https://github.com/AixaGonzales?tab=repositories"><img src="./ods3.svg" width="49%" alt="ODS 3: sitio de salud y bienestar" /></a>
@@ -67,6 +48,26 @@
 
 <p align="center"><img src="./separador.svg" width="100%" alt="" /></p>
 
-<p align="center"><img src="./titulo-objetivo.svg" width="100%" alt="" /></p>
+<p align="center"><img src="./titulo-experiencia.svg" width="100%" alt="Experiencia" /></p>
 
-<p align="center"><img src="./objetivo.svg" width="100%" alt="Objetivo" /></p>
+<p align="center"><img src="./experiencia.svg" width="100%" alt="Prácticas pre-profesionales, I.E.S. Valle Grande, 2023-2026" /></p>
+
+<p align="center"><img src="./separador.svg" width="100%" alt="" /></p>
+
+<p align="center"><img src="./titulo-competencias.svg" width="100%" alt="Competencias" /></p>
+
+<p align="center"><img src="./competencias.svg" width="100%" alt="Backend, datos, seguridad, arquitectura, testing y DevOps" /></p>
+
+<p align="center"><img src="./separador.svg" width="100%" alt="" /></p>
+
+<p align="center"><img src="./titulo-educacion.svg" width="100%" alt="Educación" /></p>
+
+<p align="center"><img src="./educacion.svg" width="100%" alt="Análisis de Sistemas, I.E.S. Valle Grande" /></p>
+
+<p align="center"><img src="./separador.svg" width="100%" alt="" /></p>
+
+<p align="center"><img src="./titulo-contribuciones.svg" width="100%" alt="Contribuciones" /></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AixaGonzales/AixaGonzales/output/snake.svg" width="100%" alt="Viborita recorriendo mis contribuciones" />
+</p>
