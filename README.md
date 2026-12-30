@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Aixa Gonzales, Backend Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Architects+Daughter&size=44&color=D95B96&center=true&vCenter=true&width=700&height=70&lines=Heyyy!+Soy+Aixa+%F0%9F%8C%B8;Backend+Developer;Bienvenidos+a+mi+perfil" alt="Heyyy! Soy Aixa" />
+</p>
+
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="Aixa Gonzales, Backend Developer" />
 </p>
 
 <p align="center">
@@ -8,7 +12,13 @@
   <a href="mailto:aixagonzalesdelvalleaburto@gmail.com"><img src="https://img.shields.io/badge/Email-Escríbeme-D95B96?style=for-the-badge&logo=gmail&logoColor=F3ADC9&labelColor=270D20" alt="Email" /></a>
 </p>
 
-## 🌸 Sobre mí
+<p align="center">
+  <img src="https://img.shields.io/badge/ESTADO-OPEN_TO_WORK-D95B96?style=for-the-badge&labelColor=270D20" alt="Open to work" />
+  <img src="https://img.shields.io/badge/MODALIDAD-REMOTO_·_HÍBRIDO_·_PRESENCIAL-7B2857?style=for-the-badge&labelColor=270D20" alt="Remoto, híbrido o presencial" />
+  <img src="https://img.shields.io/badge/FOCO-BACKEND_JAVA-D95B96?style=for-the-badge&labelColor=270D20" alt="Backend Java" />
+</p>
+
+## 🌸 Perfil profesional
 
 Soy **Aixa**, desarrolladora backend y egresada de **Análisis de Sistemas** del Instituto Valle Grande (Cañete, Perú).
 
@@ -40,15 +50,51 @@ Me gusta construir APIs y microservicios con **Java y Spring Boot**, cuidando la
 ![SonarQube](https://img.shields.io/badge/SonarQube-7B2857?style=flat-square)
 ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-7B2857?style=flat-square&logo=owasp&logoColor=FFF0F6)
 
+## ✅ Competencias técnicas
+
+| Área | Tecnologías y prácticas |
+|---|---|
+| **Backend** | Java 17, Spring Boot, WebFlux, Spring Data JPA, R2DBC, APIs REST |
+| **Datos** | PostgreSQL, MySQL, SQL Server, Oracle (básico), MongoDB (básico) |
+| **Seguridad** | Spring Security, JWT, OAuth 2.0, Keycloak, multi-tenancy |
+| **Arquitectura** | Microservicios, hexagonal, DDD, Clean Code, SOLID |
+| **Testing y calidad** | JUnit, Mockito, Selenium, JMeter, SonarQube, OWASP ZAP, JaCoCo |
+| **DevOps** | Docker Compose, Jenkins, GitLab CI, GitHub Actions |
+
+## 🏆 Experiencia
+
+**Desarrolladora Backend · Prácticas pre-profesionales**<br>
+I.E.S. Valle Grande · 2023 – 2026
+
+- **EduNova (I.E. Mixto San Luis):** desarrollé el microservicio de horarios con WebFlux y arquitectura hexagonal, con reglas que impiden cruces de horarios.
+- **Panadería Jorgito:** backend de ventas e inventario, con control de stock en una sola transacción y reportes PDF.
+- **ODS 3:** diseño del sitio y apoyo en su desarrollo con Node.js, Express y MySQL.
+
+## 🎓 Educación
+
+**Análisis de Sistemas (egresada)** · Instituto de Educación Superior Valle Grande, Cañete
+
+## 📊 Lenguajes en mis repositorios
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AixaGonzales&layout=donut&bg_color=270D20&title_color=D95B96&text_color=FFF0F6&border_color=D95B96" alt="Lenguajes más usados" />
+</p>
+
+## 🐍 Mis contribuciones
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AixaGonzales/AixaGonzales/output/snake.svg" width="100%" alt="Viborita recorriendo mis contribuciones" />
+</p>
+
 ## 📂 Proyectos destacados
 
 <p align="center">
-  <a href="https://gitlab.com/aixa.gonzalesdelvalle.aburto"><img src="./assets/edunova.svg" width="49%" alt="EduNova: microservicio de horarios" /></a>
-  <a href="https://github.com/AixaGonzales?tab=repositories"><img src="./assets/panaderia.svg" width="49%" alt="Panadería Jorgito: ventas e inventario" /></a>
+  <a href="https://gitlab.com/aixa.gonzalesdelvalle.aburto"><img src="./edunova.svg" width="49%" alt="EduNova: microservicio de horarios" /></a>
+  <a href="https://github.com/AixaGonzales?tab=repositories"><img src="./panaderia.svg" width="49%" alt="Panadería Jorgito: ventas e inventario" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/vallegrande/AS241S6_08_ArteChain/tree/develop"><img src="./assets/artechain.svg" width="49%" alt="ArteChain: marketplace de arte digital" /></a>
-  <a href="https://github.com/AixaGonzales?tab=repositories"><img src="./assets/ods3.svg" width="49%" alt="ODS 3: sitio de salud y bienestar" /></a>
+  <a href="https://github.com/vallegrande/AS241S6_08_ArteChain/tree/develop"><img src="./artechain.svg" width="49%" alt="ArteChain: marketplace de arte digital" /></a>
+  <a href="https://github.com/AixaGonzales?tab=repositories"><img src="./ods3.svg" width="49%" alt="ODS 3: sitio de salud y bienestar" /></a>
 </p>
 
 ## 🌱 Objetivo
